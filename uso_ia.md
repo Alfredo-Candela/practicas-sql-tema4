@@ -13,6 +13,7 @@ He utilizado Copilot como asistente durante la resolución de las prácticas SQL
 - Solicité posteriormente que los ejercicios se subieran a GitHub.
 - Solicité completar la Práctica 3 a partir de su presentación.
 - Solicité reorganizar las tres prácticas según una estructura `src/data/docs` y añadir el resumen de uso de IA requerido.
+- Solicité completar las prácticas 4, 5 y 6 con código sencillo y subirlas al mismo repositorio respetando su estructura.
 
 ## Uso de las recomendaciones
 
@@ -39,6 +40,8 @@ Las recomendaciones aceptadas se conservaron en los archivos `practica1.sql`, `p
 - Se excluyeron los valores `runtime = 0` en el ejercicio 10.
 - El ejercicio 3 de la Práctica 3 no se puede resolver con `moviebig.db`: `release_date` no almacena la hora.
 - Se verificaron los resultados reales mediante Python y SQLite.
+- Para las prácticas 4-6, se contrastaron las columnas de cada base con los enunciados y se adaptó `movie_status` a `status` en `moviebig.db`.
+- Se ejecutaron las 33 consultas de las prácticas 4-6 y se compararon los recuentos y primeras filas de la práctica 6 con el PDF.
 
 ## Problemas detectados
 
